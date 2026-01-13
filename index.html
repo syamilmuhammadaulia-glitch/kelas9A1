@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Official Website 9A1 | Solidaritas Tanpa Batas</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  </head>
+
+  <body>
+    <nav>
+      <div class="logo">9A<span>1</span></div>
+
+      <ul class="nav-links" id="navMenu">
+        <li><a href="#home">Beranda</a></li>
+        <li><a href="#galeri-momen">Gallery</a></li>
+        <li><a href="#walikelas">Pembimbing</a></li>
+        <li><a href="#struktur">Struktur</a></li>
+        <li><a href="#galeri-anggota">Anggota</a></li>
+        <li><a href="#piket">Piket</a></li>
+        <li><a href="#uangkas">Uang Kas</a></li>
+        <li><a href="#menfess">Menfess</a></li>
+      </ul>
+
+      <div class="nav-extra">
+        <a href="#uangkas" class="btn-kas-small">Cek Saldo</a>
+        <i
+          class="fas fa-bars"
+          id="hamburger-menu"
+          style="
+            display: none;
+            cursor: pointer;
+            margin-left: 15px;
+            font-size: 1.5rem;
+          "
+        ></i>
+      </div>
+    </nav>
+
+    <section id="home" class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content" data-aos="zoom-in" data-aos-duration="1500">
+        <div class="hero-badge">Official Class Website</div>
+        <h1>Membangun Masa Depan <br /><span>Dalam Kebersamaan</span></h1>
+        <p>
+          Wadah kreativitas, transparansi, dan solidaritas tinggi siswa kelas
+          9A1. Bersama kita mengukir prestasi.
+        </p>
+        <div class="hero-btns">
+          <a href="#struktur" class="btn-primary">Jelajahi Kelas</a>
+          <a href="#piket" class="btn-outline">Jadwal Piket</a>
+        </div>
+      </div>
+      <a href="#struktur" class="scroll-down"
+        ><i class="fas fa-chevron-down"></i
+      ></a>
+    </section>
+
+    <section id="galeri-momen" class="section">
+      <div class="text-center" style="text-align: center; margin-bottom: 40px">
+        <h2 class="title">Galeri <span>Warga 9A1</span></h2>
+        <p class="subtitle">
+          Klik pada foto untuk memperbesar momen kebersamaan kita
+        </p>
+      </div>
+
+      <div class="gallery-container">
+        <div class="gallery-wrapper">
+          <div class="gallery-card" onclick="openGallery(this)">
+            <img
+              src="https://images.unsplash.com/photo-1523240715632-d984bb4b9749?q=80&w=500"
+              alt="Momen 1"
+            />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="gallery-card" onclick="openGallery(this)">
+            <img
+              src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?q=80&w=500"
+              alt="Momen 2"
+            />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="gallery-card" onclick="openGallery(this)">
+            <img
+              src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?q=80&w=500"
+              alt="Momen 3"
+            />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="gallery-card" onclick="openGallery(this)">
+            <img
+              src="https://images.unsplash.com/photo-1491438590914-bc09fcaaf77a?q=80&w=500"
+              alt="Momen 4"
+            />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="gallery-card" onclick="openGallery(this)">
+            <img
+              src="https://images.unsplash.com/photo-1543269865-cbf427effbad?q=80&w=500"
+              alt="Momen 5"
+            />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="gallery-card" onclick="openGallery(this)">
+            <img
+              src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=500"
+              alt="Momen 6"
+            />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="gallery-card" onclick="openGallery(this)">
+            <img
+              src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?q=80&w=500"
+              alt="Momen 7"
+            />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="gallery-card" onclick="openGallery(this)">
+            <img
+              src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?q=80&w=500"
+              alt="Momen 8"
+            />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="gallery-card" onclick="openGallery(this)">
+            <img
+              src="https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=500"
+              alt="Momen 9"
+            />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="gallery-card" onclick="openGallery(this)">
+            <img
+              src="https://images.unsplash.com/photo-1519331379826-f10be5486c6f?q=80&w=500"
+              alt="Momen 10"
+            />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="walikelas" class="section">
+      <h2 class="title" data-aos="fade-up">Pembimbing <span>Kami</span></h2>
+      <div class="wali-flex-container">
+        <div class="card-wali" data-aos="fade-right" data-aos-duration="1000">
+          <div class="wali-img-box">
+            <img
+              src="walikelas.png"
+              alt="Wali Kelas 9A1"
+              onerror="this.src='https://via.placeholder.com/300x400?text=Foto+Wali+Kelas'"
+            />
+          </div>
+          <div class="wali-info">
+            <h3>Ahmad Luthfi Firdaus, S.Pd.</h3>
+            <blockquote class="wali-quote">
+              "Pendidikan adalah senjata paling ampuh untuk mengubah dunia.
+              Tetaplah solid dan teruslah bermimpi, anak-anakku di 9A1."
+            </blockquote>
+            <div class="wali-badge">Wali Kelas 9A1</div>
+          </div>
+        </div>
+
+        <div class="card-wali" data-aos="fade-left" data-aos-duration="1000">
+          <div class="wali-img-box">
+            <img
+              src="ikhsansyafiq.png"
+              alt="Ikhsan Syafiq"
+              onerror="this.src='https://via.placeholder.com/300x400?text=Foto+Pembimbing'"
+            />
+          </div>
+          <div class="wali-info">
+            <h3>Muhammad Syafiq Ikhsan, S.Sos.</h3>
+            <blockquote class="wali-quote">
+              "Setiap anak tumbuh dengan keunikannya masing-masing. Bersama kita
+              ciptakan ruang belajar yang ramah dan saling merangkul."
+            </blockquote>
+            <div class="wali-badge">Pembimbing Khusus (GPK)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="struktur" class="section gray-bg">
+      <h2 class="title" data-aos="fade-up">Struktur <span>Kelas</span></h2>
+      <h3
+        class="sub-title"
+        style="text-align: center; margin-bottom: 30px"
+        data-aos="fade-up"
+      >
+        Pengurus Kelas
+      </h3>
+
+      <div class="hierarchy-row">
+        <div
+          class="card open-modal"
+          data-aos="zoom-in"
+          data-name="Syamil Muhammad Aulia"
+          data-role="Ketua Kelas"
+          data-info="Pemimpin utama kelas 9A1 yang bertanggung jawab atas seluruh koordinasi kelas."
+        >
+          <div class="img-wrap blue">
+            <img
+              src="syamil.png"
+              onerror="this.src='https://ui-avatars.com/api/?name=9A1&background=random'"
+            />
+          </div>
+          <h4>Syamil Muhammad Aulia</h4>
+          <span>Ketua Kelas</span>
+        </div>
+      </div>
+
+      <div class="hierarchy-row">
+        <div
+          class="card open-modal"
+          data-aos="zoom-in"
+          data-name="Mohamad Akbar Al - Fattaah"
+          data-role="Wakil Ketua"
+          data-info="Mendampingi ketua dalam menjalankan tugas harian dan memastikan program kerja lancar."
+        >
+          <div class="img-wrap blue">
+            <img
+              src="akbar.png"
+              onerror="this.src='https://ui-avatars.com/api/?name=9A1&background=random'"
+            />
+          </div>
+          <h4>Mohamad Akbar Al - Fattaah</h4>
+          <span>Wakil Ketua</span>
+        </div>
+      </div>
+
+      <div class="hierarchy-row">
+        <div
+          class="card open-modal"
+          data-aos="fade-up"
+          data-aos-delay="100"
+          data-name="Banu Mibras Naufal"
+          data-role="Sekretaris"
+          data-info="Mengelola administrasi dan dokumentasi penting kelas."
+        >
+          <div class="img-wrap green">
+            <img
+              src="banu.png"
+              onerror="this.src='https://ui-avatars.com/api/?name=9A1&background=random'"
+            />
+          </div>
+          <h4>Banu Mibras Naufal</h4>
+          <span>Sekretaris</span>
+        </div>
+        <div
+          class="card open-modal"
+          data-aos="fade-up"
+          data-aos-delay="200"
+          data-name="Fakhry Zhafran Khairi"
+          data-role="Sekretaris"
+          data-info="Membantu tugas administrasi dan absensi siswa."
+        >
+          <div class="img-wrap green">
+            <img
+              src="zhafa.png"
+              onerror="this.src='https://ui-avatars.com/api/?name=9A1&background=random'"
+            />
+          </div>
+          <h4>Fakhry Zhafran Khairi</h4>
+          <span>Sekretaris</span>
+        </div>
+        <div
+          class="card open-modal"
+          data-aos="fade-up"
+          data-aos-delay="300"
+          data-name="Muhammad Alfrazi Wijaya"
+          data-role="Bendahara"
+          data-info="Mengelola keuangan utama kas kelas secara transparan."
+        >
+          <div class="img-wrap yellow">
+            <img
+              src="azi.png"
+              onerror="this.src='https://ui-avatars.com/api/?name=9A1&background=random'"
+            />
+          </div>
+          <h4>Muhammad Alfrazi Wijaya</h4>
+          <span>Bendahara</span>
+        </div>
+        <div
+          class="card open-modal"
+          data-aos="fade-up"
+          data-aos-delay="400"
+          data-name="Fadlan Ali Ibadurrahman"
+          data-role="Bendahara"
+          data-info="Mencatat setiap laporan pemasukan dan pengeluaran kas."
+        >
+          <div class="img-wrap yellow">
+            <img
+              src="ali.png"
+              onerror="this.src='https://ui-avatars.com/api/?name=9A1&background=random'"
+            />
+          </div>
+          <h4>Fadlan Ali Ibadurrahman</h4>
+          <span>Bendahara</span>
+        </div>
+      </div>
+
+      <h3
+        class="sub-title"
+        style="text-align: center; margin: 50px 0 30px"
+        data-aos="fade-up"
+      >
+        Penanggung Jawab (PJ)
+      </h3>
+      <div class="grid-pj">
+        <div
+          class="card open-modal"
+          data-aos="fade-up"
+          data-name="Abiyyu Nawwaf Almujaddid"
+          data-role="PJ Keamanan"
+          data-info="Menjaga ketertiban dan kedisiplinan kelas."
+        >
+          <div class="img-wrap red">
+            <img
+              src="nawwaf.png"
+              onerror="this.src='https://ui-avatars.com/api/?name=9A1&background=random'"
+            />
+          </div>
+          <h4>Abiyyu Nawwaf Almujaddid</h4>
+          <span>PJ Keamanan</span>
+        </div>
+        <div
+          class="card open-modal"
+          data-aos="fade-up"
+          data-name="Muhammad Hisyam An'nafi"
+          data-role="PJ Keamanan"
+          data-info="Menjaga kedisiplinan kelas bersama PJ Keamanan lainnya."
+        >
+          <div class="img-wrap red">
+            <img
+              src="hisyam.png"
+              onerror="this.src='https://ui-avatars.com/api/?name=9A1&background=random'"
+            />
+          </div>
+          <h4>Muhammad Hisyam An'nafi</h4>
+          <span>PJ Keamanan</span>
+        </div>
+        <div
+          class="card open-modal"
+          data-aos="fade-up"
+          data-name="Gayan Anahata Achmad"
+          data-role="PJ Kebersihan"
+          data-info="Menjaga kebersihan dan kenyamanan ruang kelas."
+        >
+          <div class="img-wrap orange">
+            <img
+              src="gayan.png"
+              onerror="this.src='https://ui-avatars.com/api/?name=9A1&background=random'"
+            />
+          </div>
+          <h4>Gayan Anahata Achmad</h4>
+          <span>PJ Kebersihan</span>
+        </div>
+        <div
+          class="card open-modal"
+          data-aos="fade-up"
+          data-name="Muhammad Rayhan Arrasyid Sinardo"
+          data-role="PJ Kebersihan"
+          data-info="Mengoordinir piket harian agar kelas selalu bersih."
+        >
+          <div class="img-wrap orange">
+            <img
+              src="rayhan.png"
+              onerror="this.src='https://ui-avatars.com/api/?name=9A1&background=random'"
+            />
+          </div>
+          <h4>Muhammad Rayhan Arrasyid Sinardo</h4>
+          <span>PJ Kebersihan</span>
+        </div>
+        <div
+          class="card open-modal"
+          data-aos="fade-up"
+          data-name="Nadhif Zaidan Fayyadh"
+          data-role="PJ Kesehatan"
+          data-info="Menangani teman yang sakit dan membutuhkan bantuan kesehatan awal."
+        >
+          <div class="img-wrap teal">
+            <img
+              src="nadhif.png"
+              onerror="this.src='https://ui-avatars.com/api/?name=9A1&background=random'"
+            />
+          </div>
+          <h4>Nadhif Zaidan Fayyadh</h4>
+          <span>PJ Kesehatan</span>
+        </div>
+        <div
+          class="card open-modal"
+          data-aos="fade-up"
+          data-name="Akhtar Rafif Khairullah"
+          data-role="PJ Kesehatan"
+          data-info="Mengelola kotak P3K dan urusan kesehatan kelas."
+        >
+          <div class="img-wrap teal">
+            <img
+              src="akhtar.png"
+              onerror="this.src='https://ui-avatars.com/api/?name=9A1&background=random'"
+            />
+          </div>
+          <h4>Akhtar Rafif Khairullah</h4>
+          <span>PJ Kesehatan</span>
+        </div>
+        <div
+          class="card open-modal"
+          data-aos="fade-up"
+          data-name="Muhammad Hamzah Azmi"
+          data-role="PJ Ibadah"
+          data-info="Mengoordinir kegiatan ibadah bersama teman-teman kelas."
+        >
+          <div class="img-wrap purple">
+            <img
+              src="azmi.png"
+              onerror="this.src='https://ui-avatars.com/api/?name=9A1&background=random'"
+            />
+          </div>
+          <h4>Muhammad Hamzah Azmi</h4>
+          <span>PJ Ibadah</span>
+        </div>
+        <div
+          class="card open-modal"
+          data-aos="fade-up"
+          data-name="Syauqi Nukman Abdurrahman"
+          data-role="PJ Ibadah"
+          data-info="Mengingatkan dan mengajak teman-teman untuk tertib beribadah."
+        >
+          <div class="img-wrap purple">
+            <img
+              src="nukman.png"
+              onerror="this.src='https://ui-avatars.com/api/?name=9A1&background=random'"
+            />
+          </div>
+          <h4>Syauqi Nukman Abdurrahman</h4>
+          <span>PJ Ibadah</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeri-anggota" class="section gray-bg">
+      <div class="text-center" style="text-align: center; margin-bottom: 40px">
+        <h2 class="title" data-aos="fade-up">Anggota <span>9A1</span></h2>
+        <p class="subtitle" data-aos="fade-up">
+          Koleksi momen dan profil warga kelas kami
+        </p>
+      </div>
+
+      <div class="anggota-container">
+        <div class="anggota-wrapper-scroll">
+          <div class="anggota-card" onclick="openGallery(this)">
+            <img src="adit.png" alt="Adit" />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="anggota-card" onclick="openGallery(this)">
+            <img src="azi.png" alt="Azi" />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="anggota-card" onclick="openGallery(this)">
+            <img src="azmi.png" alt="Azmi" />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="anggota-card" onclick="openGallery(this)">
+            <img src="banu.png" alt="Banu" />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="anggota-card" onclick="openGallery(this)">
+            <img src="gayan.png" alt="Gayan" />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="anggota-card" onclick="openGallery(this)">
+            <img src="hisyam.png" alt="Hisyam" />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="anggota-card" onclick="openGallery(this)">
+            <img src="nadhif.png" alt="Nadhif" />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="anggota-card" onclick="openGallery(this)">
+            <img src="nawwaf.png" alt="Nawwaf" />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="anggota-card" onclick="openGallery(this)">
+            <img src="nukman.png" alt="Nukman" />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="anggota-card" onclick="openGallery(this)">
+            <img src="rayhan.png" alt="Rayhan" />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="anggota-card" onclick="openGallery(this)">
+            <img src="syamil.png" alt="Syamil" />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="anggota-card" onclick="openGallery(this)">
+            <img src="zhafa.png" alt="Zhafa" />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="anggota-card" onclick="openGallery(this)">
+            <img src="akbar.png" alt="Akbar" />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="anggota-card" onclick="openGallery(this)">
+            <img src="ali.png" alt="Ali" />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="anggota-card" onclick="openGallery(this)">
+            <img src="akhtar.png" alt="Akhtar" />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="anggota-card" onclick="openGallery(this)">
+            <img src="gibran.png" alt="Gibran" />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="anggota-card" onclick="openGallery(this)">
+            <img src="walikelas.png" alt="Wali Kelas" />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="anggota-card" onclick="openGallery(this)">
+            <img src="ikhsansyafiq.png" alt="Ikhsan Syafiq" />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="anggota-card" onclick="openGallery(this)">
+            <img src="noval.png" alt="Noval" />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="anggota-card" onclick="openGallery(this)">
+            <img src="zhafa.png" alt="Zhafa" />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+
+          <div class="anggota-card" onclick="openGallery(this)">
+            <img src="adit.png" alt="Adit" />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="anggota-card" onclick="openGallery(this)">
+            <img src="azi.png" alt="Azi" />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="anggota-card" onclick="openGallery(this)">
+            <img src="azmi.png" alt="Azmi" />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="anggota-card" onclick="openGallery(this)">
+            <img src="banu.png" alt="Banu" />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="anggota-card" onclick="openGallery(this)">
+            <img src="gayan.png" alt="Gayan" />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="anggota-card" onclick="openGallery(this)">
+            <img src="hisyam.png" alt="Hisyam" />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="anggota-card" onclick="openGallery(this)">
+            <img src="nadhif.png" alt="Nadhif" />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="anggota-card" onclick="openGallery(this)">
+            <img src="nawwaf.png" alt="Nawwaf" />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="anggota-card" onclick="openGallery(this)">
+            <img src="nukman.png" alt="Nukman" />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="anggota-card" onclick="openGallery(this)">
+            <img src="rayhan.png" alt="Rayhan" />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="anggota-card" onclick="openGallery(this)">
+            <img src="syamil.png" alt="Syamil" />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="anggota-card" onclick="openGallery(this)">
+            <img src="zhafa.png" alt="Zhafa" />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="anggota-card" onclick="openGallery(this)">
+            <img src="akbar.png" alt="Akbar" />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="anggota-card" onclick="openGallery(this)">
+            <img src="ali.png" alt="Ali" />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="anggota-card" onclick="openGallery(this)">
+            <img src="akhtar.png" alt="Akhtar" />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="anggota-card" onclick="openGallery(this)">
+            <img src="gibran.png" alt="Gibran" />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="anggota-card" onclick="openGallery(this)">
+            <img src="walikelas.png" alt="Wali Kelas" />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="anggota-card" onclick="openGallery(this)">
+            <img src="ikhsansyafiq.png" alt="Ikhsan Syafiq" />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="anggota-card" onclick="openGallery(this)">
+            <img src="noval.png" alt="Noval" />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+          <div class="anggota-card" onclick="openGallery(this)">
+            <img src="zhafa.png" alt="Zhafa" />
+            <div class="card-overlay">Lihat Foto</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="piket" class="section">
+      <div class="text-center" style="text-align: center; margin-bottom: 40px">
+        <h2 class="title" data-aos="fade-up">
+          Manajemen <span>Kebersihan</span>
+        </h2>
+        <p class="subtitle" data-aos="fade-up">
+          Komitmen bersama menjaga kenyamanan ruang belajar kita
+        </p>
+      </div>
+
+      <div class="piket-container-custom">
+        <div class="piket-row-top">
+          <div class="piket-box" data-aos="fade-right">
+            <div class="piket-label">Jadwal Piket</div>
+            <div class="piket-img-wrapper" onclick="openGallery(this)">
+              <img src="Jadwal Piket.png" alt="Jadwal Piket 9A1" />
+              <div class="img-hover-hint">Klik untuk Perbesar</div>
+            </div>
+          </div>
+
+          <div class="piket-box" data-aos="fade-left">
+            <div class="piket-label">Kelompok Piket</div>
+            <div class="piket-img-wrapper" onclick="openGallery(this)">
+              <img src="Kelompok piket.png" alt="Kelompok Piket 9A1" />
+              <div class="img-hover-hint">Klik untuk Perbesar</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="piket-row-bottom" data-aos="zoom-in">
+          <div class="piket-box full-width">
+            <div class="piket-label">Tata Tertib Kebersihan</div>
+            <div class="piket-img-wrapper" onclick="openGallery(this)">
+              <img
+                src="Tata tertib kebersihan.png"
+                alt="Tata Tertib 9A1"
+                class="img-landscape"
+              />
+              <div class="img-hover-hint">Klik untuk Perbesar</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="uangkas" class="section gray-bg">
+      <h2 class="title" data-aos="fade-up">Laporan <span>Kas 9A1</span></h2>
+      <div class="table-container" data-aos="fade-up">
+        <div class="table-scroll-wrapper">
+          <iframe
+            src="https://docs.google.com/spreadsheets/d/e/2PACX-1vS9Pi_nym8vbYPCCddGKQR1-ZlfKb5viY2tj65_Hq1mtlg_4cD8Xs1lp6JFH7LuR_Ti_Cdl9P_357Ol/pubhtml?widget=true&amp;headers=false"
+            class="iframe-kas"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section id="pesan" class="section">
+      <div class="text-center" style="margin-bottom: 50px">
+        <h2 class="title" data-aos="fade-up">9A1 <span>PESAN</span></h2>
+        <p class="subtitle" data-aos="fade-up">
+          Sampaikan pesan tersembunyi atau dukungan untuk teman sekelasmu
+        </p>
+      </div>
+
+      <div
+        class="pesan-container"
+        style="
+          display: flex;
+          gap: 30px;
+          flex-wrap: wrap;
+          align-items: stretch;
+          max-width: 1200px;
+          margin: 0 auto;
+          padding: 0 20px;
+        "
+      >
+        <div
+          class="pesan-form"
+          data-aos="fade-right"
+          style="
+            flex: 1;
+            min-width: 320px;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 30px;
+            border-radius: 20px;
+            border: 1px solid rgba(241, 196, 15, 0.2);
+            display: flex;
+            flex-direction: column;
+          "
+        >
+          <h3
+            style="
+              color: #f1c40f;
+              margin-bottom: 25px;
+              font-weight: 700;
+              border-bottom: 2px solid rgba(241, 196, 15, 0.1);
+              padding-bottom: 10px;
+            "
+          >
+            Tulis Pesan
+          </h3>
+
+          <div class="input-group" style="margin-bottom: 15px">
+            <label
+              style="
+                display: block;
+                color: #aaa;
+                font-size: 13px;
+                margin-bottom: 8px;
+                text-transform: uppercase;
+                letter-spacing: 1px;
+              "
+              >Nama Pengirim</label
+            >
+            <input
+              type="text"
+              id="from-name"
+              placeholder="Bisa Anonim..."
+              style="
+                width: 100%;
+                padding: 12px 15px;
+                border-radius: 10px;
+                background: rgba(0, 0, 0, 0.2);
+                color: white;
+                border: 1px solid rgba(255, 255, 255, 0.1);
+                outline: none;
+              "
+            />
+          </div>
+
+          <div class="input-group" style="margin-bottom: 15px">
+            <label
+              style="
+                display: block;
+                color: #aaa;
+                font-size: 13px;
+                margin-bottom: 8px;
+                text-transform: uppercase;
+                letter-spacing: 1px;
+              "
+              >Untuk Siapa?</label
+            >
+            <input
+              type="text"
+              id="to-name"
+              placeholder="Nama teman..."
+              style="
+                width: 100%;
+                padding: 12px 15px;
+                border-radius: 10px;
+                background: rgba(0, 0, 0, 0.2);
+                color: white;
+                border: 1px solid rgba(255, 255, 255, 0.1);
+                outline: none;
+              "
+            />
+          </div>
+
+          <div class="input-group" style="margin-bottom: 25px; flex-grow: 1">
+            <label
+              style="
+                display: block;
+                color: #aaa;
+                font-size: 13px;
+                margin-bottom: 8px;
+                text-transform: uppercase;
+                letter-spacing: 1px;
+              "
+              >Isi Pesan</label
+            >
+            <textarea
+              id="message"
+              rows="5"
+              placeholder="Tuliskan pesanmu di sini..."
+              style="
+                width: 100%;
+                padding: 12px 15px;
+                border-radius: 10px;
+                background: rgba(0, 0, 0, 0.2);
+                color: white;
+                border: 1px solid rgba(255, 255, 255, 0.1);
+                border: 1px solid rgba(255, 255, 255, 0.1);
+                outline: none;
+                resize: none;
+              "
+            ></textarea>
+          </div>
+
+          <button
+            onclick="kirimpesan()"
+            class="btn-primary"
+            style="
+              width: 100%;
+              padding: 15px;
+              background: #f1c40f;
+              border: none;
+              border-radius: 10px;
+              color: #0b1120;
+              font-weight: 800;
+              cursor: pointer;
+              transition: 0.3s;
+              text-transform: uppercase;
+            "
+          >
+            Kirim Pesan
+            <i class="fas fa-paper-plane" style="margin-left: 8px"></i>
+          </button>
+        </div>
+
+        <div
+          class="pesan-list-box"
+          data-aos="fade-left"
+          style="
+            flex: 1.5;
+            min-width: 320px;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 30px;
+            border-radius: 20px;
+            border: 1px solid rgba(241, 196, 15, 0.2);
+            display: flex;
+            flex-direction: column;
+          "
+        >
+          <h3
+            style="
+              color: #f1c40f;
+              margin-bottom: 25px;
+              font-weight: 700;
+              border-bottom: 2px solid rgba(241, 196, 15, 0.1);
+              padding-bottom: 10px;
+            "
+          >
+            Pesan Terkini
+          </h3>
+
+          <div
+            id="pesan-list"
+            style="max-height: 500px; overflow-y: auto; padding-right: 10px"
+          >
+            <p
+              id="no-message"
+              style="
+                color: #666;
+                text-align: center;
+                margin-top: 100px;
+                font-style: italic;
+              "
+            >
+              <i
+                class="fas fa-envelope-open"
+                style="
+                  display: block;
+                  font-size: 2rem;
+                  margin-bottom: 10px;
+                  opacity: 0.3;
+                "
+              ></i>
+              Belum ada pesan masuk.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-content" data-aos="fade-up">
+        <div class="footer-brand">
+          <h2>9A<span>1</span></h2>
+          <p>
+            Membangun masa depan dalam kebersamaan. Wadah kreativitas,
+            transparansi, dan solidaritas tinggi siswa kelas 9A1.
+          </p>
+        </div>
+        <div class="footer-links">
+          <h3>Navigasi Cepat</h3>
+          <ul>
+            <li><a href="#home">Beranda</a></li>
+            <li><a href="#galeri-momen">Gallery</a></li>
+            <li><a href="#walikelas">Pembimbing</a></li>
+            <li><a href="#struktur">Struktur</a></li>
+            <li><a href="#galeri-anggota">Anggota</a></li>
+            <li><a href="#piket">Piket</a></li>
+            <li><a href="#uangkas">Uang Kas</a></li>
+            <li><a href="#pesan">pesan</a></li>
+            <li><a href="#uangkas" class="btn-kas-small">Cek Saldo</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h3>Hubungi Kami</h3>
+          <p>
+            <i class="fas fa-map-marker-alt"></i> Gedung Kelas 9A1, Lantai 3
+          </p>
+          <p>
+            <i class="fab fa-instagram"></i>
+            <a
+              href="https://www.instagram.com/kelaz_sembilanasatu/?utm_source=ig_web_button_share_sheet"
+              target="_blank"
+              style="color: inherit; text-decoration: none"
+              >@Republic 9A1🔥</a
+            >
+          </p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          Made with by
+          <a
+            href="https://www.instagram.com/syamiiiiiiiiiil/?utm_source=ig_web_button_share_sheet"
+            target="_blank"
+            style="color: inherit; text-decoration: none"
+            >Syamil Muhammad Aulia</a
+          >
+        </p>
+        <p>&copy; 2026 Official Website 9A1 - All Rights Reserved</p>
+      </div>
+    </footer>
+
+    <div id="modal" class="modal">
+      <div class="modal-content">
+        <span class="close-btn">&times;</span>
+        <div id="modal-data"></div>
+      </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-database-compat.js"></script>
+
+    <script src="script.js"></script>
+
+    <script>
+      AOS.init({
+        duration: 800,
+        once: false,
+        offset: 100,
+      });
+    </script>
+  </body>
+</html>
